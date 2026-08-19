@@ -173,25 +173,3 @@ This project demonstrates practical Salesforce development concepts including:
 * Performing client-side validation
 * Working with SOQL
 * Building a Salesforce application using Salesforce DX
-
-## Deployment
-
-Clone the repository:
-
-```bash
-git clone https://github.com/<your-username>/<your-repository>.git
-cd <your-repository>
-```
-
-Authenticate with a Salesforce org:
-
-```bash
-sf org login web
-```
-
-Deploy the source:
-
-```bash
-sf project deploy start --source-dir force-app
-```
-
